@@ -12,10 +12,10 @@ Je cherche un stage à partir d'avril 2027 en Front-End / Fullstack.
 ![Symfony](https://img.shields.io/badge/Symfony-000000?logo=symfony&logoColor=white)
 
 ## 🚀 Projets à voir
-- [Portfolio](En cours de Construction...🛠️) : mon site perso
-- [Billeterie d'évènement](https://lien-du-repo) : une phrase pour expliquer
-- [Projet Transversale](https://lien-du-repo) : une phrase pour expliquer
-- [Epic Digital Day](https://lien-du-repo) : une phrase pour expliquer
+- [Portfolio](En cours de Construction...🛠️) : 
+- [Billeterie d'évènement](https://github.com/Pier-12/symfony_Midori_Pierre.git) : Conception et développement d'un site web de billetterie d'événements réalisé en binôme avec Symfony. L'objectif était de créer une plateforme permettant aux utilisateurs de consulter les événements à venir, de réserver des places et de gérer leurs réservations.
+- [Projet Transversale](https://github.com/Midori-11/carbonis.git) : Projet réalisé durant notre semestre en groupe de 14 étudiants, autour de l'environnement et de la lutte contre le réchauffement climatique.
+- [Epic Digital Day](En attente de l'import sur github) : une phrase pour expliquer
 
 
 
