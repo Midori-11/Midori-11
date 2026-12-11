@@ -1,16 +1,23 @@
-## Hi there 👋
+# Bonjour, c'est Midori !👋
 
-<!--
-**Midori-11/Midori-11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiante en développement web à l'IIM School of Technology (Pôle Léonard de Vinci).
+Je cherche un stage à partir d'avril 2027 en Front-End / Fullstack.
 
-Here are some ideas to get you started:
+## 🛠️ Ce que j'utilise
+![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![Symfony](https://img.shields.io/badge/Symfony-000000?logo=symfony&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projets à voir
+- [Portfolio](En cours de Construction...🛠️) : mon site perso
+- [Billeterie d'évènement](https://lien-du-repo) : une phrase pour expliquer
+- [Projet Transversale](https://lien-du-repo) : une phrase pour expliquer
+- [Epic Digital Day](https://lien-du-repo) : une phrase pour expliquer
+
+
+
+## 📫 Me contacter
+[LinkedIn](www.linkedin.com/in/midori-baskara) · [Portfolio](En cours de Construction...🛠️)
